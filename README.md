@@ -27,7 +27,7 @@ queue and planned the cabling for an HR office move (44 data points). I tracked
 a network broadcast storm back to a looped cable. With the team, I built and
 deployed a voice-to-PDF tool for clinicians that keeps no patient data.
 
-Before Australia I was an IT technician in Nyeri, Kenya, for two years. I
+Before Australia I was an IT technician in Nyeri, Kenya, from 2021 to 2023. I
 repaired hardware, set up small-office networks and built websites for local
 businesses, and spent three months in the county government's ICT directorate.
 
