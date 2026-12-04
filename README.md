@@ -1,12 +1,14 @@
 ## Samuel Ngiri
 
-I'm a software developer in Adelaide. I finished my Bachelor of IT at Flinders
-University in July 2026 and I'm looking for a junior developer role, in
-Adelaide or remote. Full-time, part-time or contract are all fine.
+I'm an IT graduate in Adelaide. I finished my Bachelor of IT at Flinders
+University in July 2026 and I'm looking for work in IT support, systems, data
+or software development, in Adelaide, regional SA or remote. Full-time,
+part-time or contract are all fine, and I can start now. I can be trusted to
+work on my own, and I work well in a team.
 
 A lot of what I've learned about software came from running my own. Over the
-last couple of years I've written about 40,000 lines of Rust across four
-services I run in production. The biggest is a media archive that stores
+last couple of years I've built four Rust services that I run in production.
+The biggest is a media archive that stores
 3.2 TB of source files in 325 GB (8.5 million objects). Behind it is a SQLite
 database of 20 million rows, which has to take heavy writes during ingest and
 still serve reads quickly. The other services are:
@@ -21,9 +23,10 @@ still serve reads quickly. The other services are:
 Those repos are private because they run live services, but I'm happy to walk
 through the code.
 
-During my degree I did a 60-day placement with the ICT team at ACHA, across
+From October 2025 to February 2026 I worked in the ICT team at ACHA, across
 Ashford, Flinders Private and The Memorial hospitals. I worked the ticket
-queue and planned the cabling for an HR office move (44 data points). I tracked
+queue, from P1 outages to P5 requests, and planned the cabling for an HR
+office move (44 data points). I tracked
 a network broadcast storm back to a looped cable. With the team, I built and
 deployed a voice-to-PDF tool for clinicians that keeps no patient data.
 
@@ -35,7 +38,7 @@ businesses, and spent three months in the county government's ICT directorate.
 
 - [Heartbleed_Demo](https://github.com/ngir0003/Heartbleed_Demo): a lab I built for a cybersecurity unit. OpenSSL 1.0.1f is compiled from source behind stunnel, with a Flask app and an attacker container that reads session cookies out of server memory. Runs on x86 and ARM.
 - [webScraping](https://github.com/ngir0003/webScraping) and [telegram_bot](https://github.com/ngir0003/telegram_bot): a scraper that pulls data from dynamic sites into SQLite and downloads the media, and a bot that posts the results to Telegram.
-- [solana-trader](https://github.com/ngir0003/solana-trader): a small Python client for the Jupiter v6 swap API, with retry and backoff around the RPC calls.
+- [solana-trader](https://github.com/ngir0003/solana-trader): a Python client for the Jupiter v6 swap API, with retry and backoff around the RPC calls. The trading and backtesting system I built on it runs 338 automated tests.
 - [Terranean Assault](https://github.com/MightyAttacker/Terranean-Assault): a Unity game we built as a team for a game development unit. I did gameplay programming.
 
 ### What I use
